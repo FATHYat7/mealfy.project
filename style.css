@@ -1,0 +1,567 @@
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+  }
+  
+  body {
+    font-family: 'Arial', sans-serif;
+    background-color: #f4f4f4;
+    color: #333;
+  }
+  
+  header {
+    background: #fff;
+    padding: 20px 0;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+  }
+  
+  header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    max-width: 1100px;
+    margin: auto;
+    padding: 0 20px;
+  }
+  
+  .logo {
+    font-size: 26px;
+    font-weight: bold;
+    color: #d32f2f;
+  }
+  
+  .logo span {
+    color: #333;
+  }
+  
+  nav ul {
+    list-style: none;
+    display: flex;
+    gap: 20px;
+  }
+  
+  nav ul li a {
+    text-decoration: none;
+    color: #444;
+    font-weight: 500;
+    position: relative;
+  }
+  
+  nav ul li a.active {
+    color: #d32f2f;
+  }
+  
+  nav ul li a.active::after {
+    content: "";
+    display: block;
+    height: 2px;
+    width: 60%;
+    background-color: #d32f2f;
+    position: absolute;
+    bottom: -5px;
+    left: 0;
+  }
+  
+  .toggle-theme {
+    font-size: 20px;
+  }
+  
+  .hero {
+    padding: 60px 20px;
+    background-color: #eee;
+  }
+  
+  .hero .container {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    flex-wrap: wrap;
+    max-width: 1100px;
+    margin: auto;
+  }
+  
+  .hero-text {
+    flex: 1 1 45%;
+  }
+  
+  .hero-text h1 {
+    font-family: 'Caveat', cursive;
+    font-size: 48px;
+    margin-bottom: 20px;
+  }
+  
+  .hero-text p {
+    font-size: 16px;
+    margin-bottom: 30px;
+    color: #666;
+  }
+  
+  .buttons {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+  }
+  
+  .book-btn {
+    background-color: #d32f2f;
+    color: #fff;
+    padding: 12px 25px;
+    border-radius: 30px;
+    text-decoration: none;
+    font-weight: bold;
+  }
+  
+  .video-btn {
+    text-decoration: none;
+    font-weight: bold;
+    color: #333;
+    display: flex;
+    align-items: center;
+    gap: 10px;
+  }
+  
+  .video-btn .play {
+    display: inline-block;
+    width: 30px;
+    height: 30px;
+    border: 3px solid #d32f2f;
+    border-radius: 50%;
+    text-align: center;
+    line-height: 25px;
+    color: #d32f2f;
+    font-size: 14px;
+  }
+  
+  .hero-image {
+    flex: 1 1 45%;
+    text-align: center;
+  }
+  
+  .hero-image img {
+    max-width: 100%;
+    border-radius: 50%;
+  }
+  
+
+  .chefs {
+    padding: 60px 20px;
+    background-color: #fff;
+    text-align: center;
+  }
+  
+  .chefs h5 {
+    color: gray;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  
+  .chefs h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 36px;
+    margin-bottom: 40px;
+  }
+  
+  .chefs h2 span {
+    color: #d32f2f;
+  }
+  
+  .chefs-grid {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    flex-wrap: wrap;
+  }
+  
+  .chef-card {
+    background: #fff;
+    border-radius: 12px;
+    box-shadow: 0 2px 15px rgba(0,0,0,0.1);
+    max-width: 300px;
+    padding: 20px;
+    transition: transform 0.3s;
+  }
+  
+  .chef-card:hover {
+    transform: translateY(-10px);
+  }
+  
+  .chef-card img {
+    width: 100%;
+    border-top-left-radius: 12px;
+    border-top-right-radius: 12px;
+    margin-bottom: 15px;
+  }
+  
+  .chef-card h3 {
+    margin: 10px 0 5px;
+  }
+  
+  .chef-card .title {
+    font-style: italic;
+    color: #666;
+    font-size: 14px;
+    margin-bottom: 10px;
+  }
+  
+  .chef-card p {
+    color: #555;
+    font-size: 14px;
+  }
+  
+
+
+
+
+
+
+
+
+
+
+
+
+  .gallery {
+    display: flex;
+    flex-wrap: nowrap;      
+    gap: 10px;
+    overflow-x: auto;        
+    padding: 20px;
+    background-color: #fff;
+    justify-content: flex-start;
+  }
+  
+  .gallery img {
+    flex: 0 0 auto;           
+    width: 180px;            
+    height: 180px;
+    border-radius: 10px;
+    object-fit: cover;
+    box-shadow: 0 2px 8px rgba(0, 0, 0, 0.2);
+  }
+  
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+/* 
+  body {
+    font-family: 'Arial', sans-serif;
+    background: #fff;
+    margin: 0;
+    padding: 0;
+    color: #333;
+  }
+   */
+  .contact-section {
+    max-width: 900px;
+    margin: auto;
+    padding: 40px 20px;
+    text-align: center;
+  }
+  
+  .contact-section h5 {
+    color: gray;
+    letter-spacing: 1px;
+    margin-bottom: 10px;
+  }
+  
+  .contact-section h2 {
+    font-family: 'Caveat', cursive;
+    font-size: 32px;
+    margin-bottom: 30px;
+  }
+  
+  .contact-section h2 span {
+    color: #d32f2f;
+  }
+  
+  .map-container {
+    margin-bottom: 30px;
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  
+  .info-grid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    justify-content: space-between;
+    margin-bottom: 40px;
+  }
+  
+  .info-box {
+    background: #f9f9f9;
+    flex: 1 1 calc(50% - 10px);
+    padding: 20px;
+    text-align: left;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .info-box .icon {
+    font-size: 24px;
+    color: #d32f2f;
+    margin-right: 10px;
+  }
+  
+  .info-box h4 {
+    margin: 10px 0 5px;
+  }
+  
+  .contact-form {
+    background: #f9f9f9;
+    padding: 30px;
+    border-radius: 10px;
+    box-shadow: 0 2px 8px rgba(0,0,0,0.1);
+  }
+  
+  .contact-form .form-row {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 15px;
+  }
+  
+  .contact-form input,
+  .contact-form textarea {
+    width: 100%;
+    padding: 12px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+    font-family: inherit;
+  }
+  
+  .contact-form textarea {
+    height: 120px;
+    resize: vertical;
+  }
+  
+  .contact-form button {
+    background-color: #d32f2f;
+    color: #fff;
+    padding: 12px 30px;
+    border: none;
+    border-radius: 30px;
+    font-weight: bold;
+    cursor: pointer;
+    margin-top: 15px;
+  }
+  
+
+
+
+
+
+
+
+  /* body {
+    font-family: Arial, sans-serif;
+    background-color: #f9f9f9;
+    margin: 0;
+    padding: 40px;
+  } */
+  
+  .contact-form {
+    max-width: 900px;
+    margin: auto;
+    background: #fff;
+    padding: 40px;
+    border-radius: 10px;
+    box-shadow: 0 0 20px rgba(0,0,0,0.1);
+  }
+  
+  form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+  }
+  
+  .form-group {
+    display: flex;
+    gap: 20px;
+  }
+  
+  .form-group input {
+    flex: 1;
+  }
+  
+  input[type="text"],
+  input[type="email"],
+  textarea {
+    width: 100%;
+    padding: 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    font-size: 16px;
+  }
+  
+  /* textarea {
+    resize: vertical;
+  } */
+  
+  .send-btn {
+    background-color: #c81010;
+    color: white;
+    padding: 15px;
+    font-size: 16px;
+    border: none;
+    border-radius: 30px;
+    cursor: pointer;
+    width: 180px;
+    align-self: center;
+    transition: background 0.3s ease;
+  }
+  
+  .send-btn:hover {
+    background-color: #a50f0f;
+  }
+  
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+  
+  .footer {
+    background-color: #000;
+    padding: 40px 20px;
+  }
+  
+  .footer-container {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: space-between;
+    gap: 30px;
+    max-width: 1200px;
+    margin: auto;
+  }
+  
+  .footer-section {
+    flex: 1 1 220px;
+    min-width: 200px;
+  }
+  
+  .footer-section h3,
+  .footer-section h2 {
+    margin-bottom: 15px;
+  }
+  
+  .footer-section p,
+  .footer-section li {
+    font-size: 14px;
+    line-height: 1.7;
+  }
+  
+  .logo {
+    font-size: 24px;
+    font-weight: bold;
+  }
+  
+  .logo span {
+    color: red;
+  }
+  
+  .social-media hr {
+    border: none;
+    border-top: 1px solid #444;
+    margin: 10px 0;
+  }
+  
+  .icons a {
+    margin-right: 10px;
+    font-size: 18px;
+    text-decoration: none;
+  }
+  
+  .newsletter-form {
+    display: flex;
+    margin-top: 10px;
+  }
+  
+  .newsletter-form input {
+    flex: 1;
+    padding: 10px;
+    border: none;
+    border-radius: 3px 0 0 3px;
+  }
+  
+  .newsletter-form button {
+    padding: 10px 15px;
+    border: none;
+    background-color: #c81010;
+    color: white;
+    border-radius: 0 3px 3px 0;
+    cursor: pointer;
+  }
+  
+  .footer-section ul {
+    list-style: none;
+    padding: 0;
+  }
+  
+  .footer-section li {
+    margin-bottom: 8px;
+  }
+  
